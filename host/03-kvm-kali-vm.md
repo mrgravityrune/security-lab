@@ -1,8 +1,8 @@
 # Kali VM on KVM
 
-**Status:** `libvirtd` and the `default` NAT network are Built. I checked Dec 7 2026. I defined the VM, and it is shut off.
+**Status:** `libvirtd` and the `default` NAT network are Built. I checked Dec 7 2026 at 7:01 PM Pacific. `KALI` was running.
 
-`libvirtd` is active. I defined the Kali VM in libvirt as `KALI`. It is currently shut off, and it boots on demand. I have not recorded a boot in these notes yet.
+`libvirtd` is active. I defined the Kali VM in libvirt as `KALI` (`qemu:///system`). I booted it, and it was running: 3 vCPUs, 4 GiB RAM, and one virtio NIC on libvirt's default NAT network. Autostart is off.
 
 My VM uses NAT. It is not an isolated lab. A network with no path to my house is [planned](../lab-network/isolated-lab-design.md) and is not built.
 
@@ -10,11 +10,9 @@ My VM uses NAT. It is not an isolated lab. A network with no path to my house is
 
 - [ ] `libvirtd` is still active
 - [ ] `default` is still active and set to autostart
-- [ ] I have booted `KALI` once, and I have written the date down
+- [x] I have booted `KALI` once, and I have written the date down
 - [ ] I can see the USB Wi-Fi adapter inside the guest
 - [ ] I have only used it on my own network
-
-TODO: I still need to record one boot of `KALI`. It is defined and shut off. I have not written down a successful boot yet.
 
 ## Install
 
@@ -48,11 +46,11 @@ I mean to pass a USB Wi-Fi adapter into the VM: Linksys WUSB600N v1, Ralink RT28
 
 In virt-manager I use Add Hardware, then USB Host Device.
 
-On Dec 7 2026 my host showed only the built-in `wlan0`. I did not detect the Ralink USB adapter. It was likely unplugged, so it was not present in the guest either.
+On Dec 7 2026 at 7:01 PM Pacific the Linksys adapter was on the host as a second wireless interface, `wlan1`, in managed mode, next to the built-in `wlan0`. The chipset is Ralink RT2870, USB ID 1737:0071. I have not passed it through to the `KALI` guest. The VM config has no hostdev, so `iw dev` inside the guest is still pending.
 
 My rule for that adapter is the same as the rest of this repo. I only touch my own network.
 
-TODO: When I plug the adapter in, I will run `iw dev` in the guest and record whether it appears. I will not include a MAC address.
+TODO: I will pass the RT2870 adapter through to `KALI` with a USB hostdev and confirm it with `iw dev` in the guest. I will not record a MAC address.
 
 ## Snapshots
 
