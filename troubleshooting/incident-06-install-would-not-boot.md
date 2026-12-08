@@ -36,12 +36,12 @@ initrd  /initramfs-linux.img
 options root=PARTUUID=<PARTUUID_FROM_BLKID> rw
 ```
 
-The `title` line is what that boot entry said. The laptop later moved to EndeavourOS (Arch-based). I am not describing the current OS with that title.
+The `title` line is what that boot entry said. I later moved the laptop to EndeavourOS (Arch-based). I am not describing my current OS with that title.
 
 Then I rebooted.
 
 ## Lesson
 
-When it looks like the data is gone after a reboot, check which environment you booted, and mount the real disk before you reinstall. Read the whole boot entry one line at a time.
+When it looks like the data is gone after a reboot, I check which environment I booted, and I mount the real disk before I reinstall. I read the whole boot entry one line at a time.
 
-Mistyped device names (`nvme0np1` versus `nvme0n1p1`) cost a loop on the same day. I am not publishing the real device path.
+Mistyped device names (`nvme0np1` versus `nvme0n1p1`) cost me a loop on the same day. I am not publishing the real device path.

@@ -2,24 +2,24 @@
 
 **Status:** Built
 **Date:** Nov 4 2026
-**Where:** writing an EndeavourOS ISO to a USB stick for `coyote`.
+**Where:** I was writing an EndeavourOS ISO to a USB stick for `coyote`.
 
-This is a small note. It sits next to [incident 06](incident-06-install-would-not-boot.md) because both are part of getting an OS onto the laptop.
+This is a small note. I keep it next to [incident 06](incident-06-install-would-not-boot.md) because both are part of getting an OS onto my laptop.
 
 ## Symptom
 
-`dd` failed twice:
+`dd` failed on me twice:
 
 - `dd: failed to open '~/Downloads/<iso>'`
 - `of=dev/sdc` with no leading slash
 
 ## Root cause
 
-The fish shell does not expand `~` after `if=`. The output path was missing `/`, so it was not a device node.
+The fish shell does not expand `~` after `if=`. My output path was missing `/`, so it was not a device node.
 
 ## Fix
 
-Check `lsblk` and be sure the target is the USB stick. `dd` overwrites whatever path you give it.
+I check `lsblk` and make sure the target is the USB stick. `dd` overwrites whatever path I give it.
 
 ```bash
 sudo umount /dev/sdX*
@@ -31,4 +31,4 @@ sync
 
 ## Lesson
 
-Check the target device. Use `$HOME` in `dd` arguments when the shell is fish.
+I check the target device. I use `$HOME` in `dd` arguments when my shell is fish.

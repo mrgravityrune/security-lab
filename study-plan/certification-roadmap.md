@@ -2,7 +2,7 @@
 
 **Status:** Planned. I currently hold none of these. I have no exam scheduled.
 
-I am not listing prices. They go stale, and they do not show what I know.
+I am not listing prices. Prices go stale, and they do not show what I know.
 
 | Certification | When, in this plan | Where I am |
 |---|---|---|
@@ -16,5 +16,5 @@ I am not listing prices. They go stale, and they do not show what I know.
 
 ## Verification
 
-- [ ] Still no certifications
-- [ ] No exam date has been added
+- [ ] I still hold no certifications
+- [ ] I have not added an exam date

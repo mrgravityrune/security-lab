@@ -11,13 +11,13 @@
 - Defence: firewall, IDS, SIEM, segmentation, least privilege, logging
 - Network design
 
-A SIEM such as Wazuh is a study topic and a [feasibility note](https://github.com/mrgravityrune/homelab/blob/main/docs/11-wazuh-feasibility.md) in the homelab repo. It is not installed.
+A SIEM such as Wazuh is a study topic for me, and I have a [feasibility note](https://github.com/mrgravityrune/homelab/blob/main/docs/11-wazuh-feasibility.md) in the homelab repo. I have not installed it.
 
 ## Projects
 
 1. OPNsense and VLANs. I will call this done only when a device on an IoT or lab VLAN cannot reach the server or the workstation. Not started.
-2. Harden one of my own services until password login is refused, only the intended ports are open, and the logs show that. Not started. Key-only SSH on the media server is a step in that direction, not this finished project.
-3. Crack hashes of my own test accounts only. Not started. I am not publishing hashes or wordlists.
+2. I will harden one of my own services until password login is refused, only the intended ports are open, and the logs show that. Not started. Key-only SSH on the media server is a step in that direction, not this finished project.
+3. I will crack hashes of my own test accounts only. Not started. I am not publishing hashes or wordlists.
 
 ## Resources
 
@@ -27,4 +27,4 @@ A SIEM such as Wazuh is a study topic and a [feasibility note](https://github.co
 
 ## Related
 
-[Certification roadmap](certification-roadmap.md). Security+ comes after this phase in the plan. Practice questions I already did are not the exam.
+[Certification roadmap](certification-roadmap.md). I put Security+ after this phase in the plan. Practice questions I already did are not the exam.

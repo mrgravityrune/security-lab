@@ -10,15 +10,15 @@
 
 ## Diagnosis
 
-The service kept dying and starting again. I rebooted the laptop. After the reboot, `tailscaled` stayed up. SSH still did not answer.
+The service kept dying and starting again. I rebooted my laptop. After the reboot, `tailscaled` stayed up. SSH still did not answer.
 
 ## Root cause
 
-The likely cause is a pending kernel update on Arch, where the running kernel's modules no longer matched. I am calling that a likely cause. I do not have a saved module-mismatch line from that afternoon.
+I think the likely cause is a pending kernel update on Arch, where the running kernel's modules no longer matched. I am calling that a likely cause. I do not have a saved module-mismatch line from that afternoon.
 
 ## Fix
 
-A reboot stopped the crash loop.
+My reboot stopped the crash loop.
 
 SSH was still closed, so I enabled `sshd`. Both `sshd` and `tailscaled` were active after that.
 
@@ -26,4 +26,4 @@ The node also re-registered under a new MagicDNS name and left a stale entry. I 
 
 ## Lesson
 
-On this Arch-based system, a kernel update that has not been booted can take a service down when its modules no longer match the running kernel. After the reboot, check that SSH is actually enabled. A Tailscale node can come back under a new name and leave the old one behind.
+On this Arch-based system, a kernel update that I have not booted can take a service down when its modules no longer match the running kernel. After the reboot, I check that SSH is actually enabled. I learned that a Tailscale node can come back under a new name and leave the old one behind.

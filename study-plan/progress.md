@@ -1,8 +1,8 @@
 # Progress
 
-**Status:** every box is open. I do not have finished curriculum artifacts to link. When something is real, it gets a link to a file in this repo. None exist yet.
+**Status:** every box is open. I do not have finished curriculum artifacts to link. When something is real, I add a link to a file in this repo. I have none yet.
 
-Practice questions for Security+ SY0-701 (Oct 29 to Nov 2 2026) are not a checked item. I do not hold the cert.
+I am not checking off my Security+ SY0-701 practice questions (Oct 29 to Nov 2 2026). I do not hold the cert.
 
 ## Phase 1
 

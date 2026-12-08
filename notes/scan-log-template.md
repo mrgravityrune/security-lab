@@ -1,6 +1,6 @@
 # Scan log template
 
-No logs are filed here. This is a blank form. Copy it when there is a real test to record.
+I have not filed any logs here. This is a blank form. I copy it when I have a real test to record.
 
 - Date:
 - Target (a system I own, or a platform that invited the test):
@@ -9,4 +9,4 @@ No logs are filed here. This is a blank form. Copy it when there is a real test 
 - What I saw:
 - Follow-up:
 
-Do not put credentials, personal data, or out-of-scope targets in this file. Do not invent results to fill the form.
+I do not put credentials, personal data, or out-of-scope targets in this file. I do not invent results to fill the form.

@@ -1,8 +1,8 @@
 # Targets
 
-**Status:** Planned. None of these are running. I have no scan results and no reports.
+**Status:** Planned. I am not running any of these. I have no scan results and no reports.
 
-They belong on the [isolated lab network](isolated-lab-design.md), which is also not built. They do not belong on the media server.
+I want them on the [isolated lab network](isolated-lab-design.md), which I also have not built. I do not want them on the media server.
 
 | Target | Role | Status |
 |---|---|---|
@@ -12,8 +12,8 @@ They belong on the [isolated lab network](isolated-lab-design.md), which is also
 | Windows evaluation VM | A Windows target I am allowed to use | Planned |
 | GOAD | An Active Directory lab, later | Planned |
 
-Practice platforms that are not virtual machines on this laptop: Hack The Box, TryHackMe, picoCTF. Using them is also Planned, not done.
+Practice platforms that are not virtual machines on this laptop: Hack The Box, TryHackMe, picoCTF. I have not used them. That is Planned, not done.
 
 ## Verification
 
-- [ ] This list is still only a list
+- [ ] This is still only a list

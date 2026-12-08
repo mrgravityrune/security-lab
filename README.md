@@ -1,8 +1,8 @@
 # Security lab
 
-Notes on my pentest laptop, the lab network I have not built yet, and a study plan I have not started checking off.
+These are my notes on my pentest laptop, the lab network I have not built yet, and a study plan I have not started checking off.
 
-The host is a ThinkPad T470 I call `coyote`. It runs EndeavourOS (Arch-based), kernel 6.18 LTS, checked Dec 7 2026. A Kali virtual machine named `KALI` is defined under KVM and is shut off. The study plan is a plan. I do not have findings, reports, or completed rooms to show.
+My host is a ThinkPad T470 I call `coyote`. It runs EndeavourOS (Arch-based), kernel 6.18 LTS, which I checked Dec 7 2026. I defined a Kali virtual machine named `KALI` under KVM, and it is shut off. My study plan is a plan. I do not have findings, reports, or completed rooms to show.
 
 I only test systems I own or have written permission to test. The full rule is [SCOPE-AND-LEGALITY.md](SCOPE-AND-LEGALITY.md).
 
@@ -13,9 +13,9 @@ I only test systems I own or have written permission to test. The full rule is [
 | EndeavourOS (Arch-based), kernel 6.18 LTS | Built. Fresh install Nov 4 2026. Checked Dec 7. |
 | Manual Arch-style install on Nov 3 | Wiped. `pacman.log` starts 2026-11-04. |
 | sshd, tailscaled, and libvirtd | Built. All active on Dec 7. |
-| Kali VM `KALI` under KVM | Defined, currently shut off. It boots on demand. A recorded boot is still open. |
+| Kali VM `KALI` under KVM | Defined, currently shut off. It boots on demand. I still have not recorded a boot. |
 | libvirt `default` NAT network | Built. Active and set to autostart. Incident 08 is resolved. |
-| USB Wi-Fi adapter | Not detected on Dec 7. Only built-in `wlan0` was present. Likely unplugged. |
+| USB Wi-Fi adapter | Not detected on Dec 7. Only built-in `wlan0` was present. I think it was unplugged. |
 | Isolated lab network for targets | Planned |
 | Study plan, rooms, and reports | Planned. Nothing is checked off |
 | Certifications | None. Security+ SY0-701 is what I am studying toward. No exam date |
@@ -32,7 +32,7 @@ ThinkPad T470 (`coyote`):
 - Hypervisor: KVM, libvirt, virt-manager
 - Guest: Kali
 
-The supervisor password that was set by a previous owner is documented in the homelab repo: [ThinkPad BIOS unlock](https://github.com/mrgravityrune/homelab/blob/main/thinkpad-bios-unlock/README.md).
+A previous owner had set a supervisor password. I documented removing it in the homelab repo: [ThinkPad BIOS unlock](https://github.com/mrgravityrune/homelab/blob/main/thinkpad-bios-unlock/README.md).
 
 ## Pages
 
@@ -49,8 +49,8 @@ The supervisor password that was set by a previous owner is documented in the ho
 | [Notes](notes/README.md) | Only lessons I have already hit |
 | [Troubleshooting](troubleshooting/) | Install, libvirt, and a Dec 7 tailscaled crash loop |
 
-Home network context lives in [mrgravityrune/homelab](https://github.com/mrgravityrune/homelab).
+I keep my home-network context in [mrgravityrune/homelab](https://github.com/mrgravityrune/homelab).
 
 ## Security note
 
-No real addresses, keys, account names, or tailnet names. I do not publish scan output, because I do not have any to publish.
+I do not publish real addresses, keys, account names, or tailnet names. I do not publish scan output, because I do not have any to publish.
