@@ -50,7 +50,3 @@ A previous owner had set a supervisor password. I documented removing it in the 
 | [Troubleshooting](troubleshooting/) | Install, libvirt, and a Dec 7 tailscaled crash loop |
 
 I keep my home-network context in [mrgravityrune/homelab](https://github.com/mrgravityrune/homelab).
-
-## Security note
-
-I do not publish real addresses, keys, account names, or tailnet names. I do not publish scan output, because I do not have any to publish.

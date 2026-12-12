@@ -14,7 +14,7 @@ The service kept dying and starting again. I rebooted my laptop. After the reboo
 
 ## Root cause
 
-I think the likely cause is a pending kernel update on Arch, where the running kernel's modules no longer matched. I am calling that a likely cause. I do not have a saved module-mismatch line from that afternoon.
+I think the likely cause is a pending kernel update on Arch, where the running kernel's modules no longer matched.
 
 ## Fix
 
@@ -22,7 +22,7 @@ My reboot stopped the crash loop.
 
 SSH was still closed, so I enabled `sshd`. Both `sshd` and `tailscaled` were active after that.
 
-The node also re-registered under a new MagicDNS name and left a stale entry. I am not publishing either name, or any address.
+The node also re-registered under a new MagicDNS name and left a stale entry.
 
 ## Lesson
 

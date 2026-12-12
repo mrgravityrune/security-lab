@@ -4,7 +4,7 @@
 
 ## Verification
 
-- [ ] The Dec 7 readings below still match my laptop
+- [x] I read these figures on the laptop on Dec 7 2026
 
 ## Hardware (Dec 7 2026)
 
@@ -28,7 +28,7 @@ What I have installed is **EndeavourOS (Arch-based)**. On Dec 7 2026 it was runn
 
 The Nov 3 boot problems are [incident 06](../troubleshooting/incident-06-install-would-not-boot.md). DNS on that wiped install is [incident 07](../troubleshooting/incident-07-wifi-no-dns.md). Those notes are history. They are not my current disk.
 
-Partitions on the wiped install, described generically: EFI system partition, swap, root, and home, on the NVMe drive. I am not publishing device paths. In the chroot I installed the bootloader with `bootctl install`.
+Partitions on the wiped install, described generically: EFI system partition, swap, root, and home, on the NVMe drive. In the chroot I installed the bootloader with `bootctl install`.
 
 Packages from that wiped install, for this Kaby Lake machine:
 

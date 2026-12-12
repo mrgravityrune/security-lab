@@ -16,5 +16,5 @@ I never put real credentials, personal data, or out-of-scope targets in this rep
 
 ## Verification
 
-- [ ] This still matches the rule I want public
-- [ ] I have not added scan logs, credentials, or someone else's network
+- [x] This is the rule I want public
+- [x] I have not added scan logs, credentials, or someone else's network

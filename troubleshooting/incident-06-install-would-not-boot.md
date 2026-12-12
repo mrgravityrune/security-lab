@@ -21,7 +21,7 @@ I read `/boot/loader/entries/*.conf`.
 
 ## Root cause
 
-Nothing was lost. The installer ISO runs from RAM, so a live session that was not saved looks empty after a reboot.
+I had not lost anything. The installer ISO runs from RAM, so a live session that I had not saved looks empty after a reboot.
 
 The boot failure was a systemd-boot entry. `root=PARTUUID=` was empty, and two names were mistyped: `vmlinuz=linux` and `initrid`.
 
@@ -36,7 +36,7 @@ initrd  /initramfs-linux.img
 options root=PARTUUID=<PARTUUID_FROM_BLKID> rw
 ```
 
-The `title` line is what that boot entry said. I later moved the laptop to EndeavourOS (Arch-based). I am not describing my current OS with that title.
+The `title` line is what that boot entry said. I later moved the laptop to EndeavourOS (Arch-based). That title is the old boot entry.
 
 Then I rebooted.
 
@@ -44,4 +44,4 @@ Then I rebooted.
 
 When it looks like the data is gone after a reboot, I check which environment I booted, and I mount the real disk before I reinstall. I read the whole boot entry one line at a time.
 
-Mistyped device names (`nvme0np1` versus `nvme0n1p1`) cost me a loop on the same day. I am not publishing the real device path.
+Mistyped device names (`nvme0np1` versus `nvme0n1p1`) cost me a loop on the same day.

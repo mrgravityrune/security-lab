@@ -25,7 +25,7 @@ I enable `systemd-resolved`. I point `/etc/resolv.conf` at the stub resolver (a 
 NameResolvingService=systemd-resolved
 ```
 
-I leave the `iwctl` shell with `exit` before any of that. Those commands belong at the normal prompt. I did not write down the exact symlink command.
+I leave the `iwctl` shell with `exit` before any of that. Those commands belong at the normal prompt.
 
 ## Lesson
 

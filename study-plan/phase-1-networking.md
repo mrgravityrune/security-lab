@@ -13,7 +13,7 @@
 
 ## Projects
 
-I have not done any of these as curriculum projects. Documenting my home network in the homelab repo is a start toward project 1. I leave the box unchecked until I treat that write-up as the finished project.
+I have not done any of these as curriculum projects. I started toward project 1 by writing up my home network in the homelab repo. I leave the box unchecked until I treat that write-up as the finished project.
 
 1. I will map and document my own network.
 2. I will capture DNS traffic to the AdGuard server in Wireshark. Filter: `udp.port == 53 || tcp.port == 853`.

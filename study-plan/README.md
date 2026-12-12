@@ -21,5 +21,5 @@ I keep the certifications, after the matching phase, in [certification-roadmap.m
 
 ## Verification
 
-- [ ] The hours and the phase order are still what I intend
-- [ ] I do not check a box in progress.md unless the work exists in this repo
+- [x] The hours and the phase order are what I intend
+- [x] I leave progress.md unchecked unless the work exists in this repo

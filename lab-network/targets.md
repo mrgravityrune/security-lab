@@ -16,4 +16,4 @@ Practice platforms that are not virtual machines on this laptop: Hack The Box, T
 
 ## Verification
 
-- [ ] This is still only a list
+- [x] This is still only a list

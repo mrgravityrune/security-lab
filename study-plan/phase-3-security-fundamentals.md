@@ -17,7 +17,7 @@ A SIEM such as Wazuh is a study topic for me, and I have a [feasibility note](ht
 
 1. OPNsense and VLANs. I will call this done only when a device on an IoT or lab VLAN cannot reach the server or the workstation. Not started.
 2. I will harden one of my own services until password login is refused, only the intended ports are open, and the logs show that. Not started. Key-only SSH on the media server is a step in that direction, not this finished project.
-3. I will crack hashes of my own test accounts only. Not started. I am not publishing hashes or wordlists.
+3. I will crack hashes of my own test accounts only. Not started.
 
 ## Resources
 

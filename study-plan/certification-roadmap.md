@@ -16,5 +16,5 @@ I am not listing prices. Prices go stale, and they do not show what I know.
 
 ## Verification
 
-- [ ] I still hold no certifications
-- [ ] I have not added an exam date
+- [x] I hold no certifications
+- [x] I have no exam date

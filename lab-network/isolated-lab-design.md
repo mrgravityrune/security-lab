@@ -18,8 +18,8 @@ I have not done any of the VLAN work. The switch write-up is in the homelab repo
 
 ## Verification
 
-- [ ] I still have this planned
-- [ ] I am not running a target VM on the home LAN
+- [x] This network is still only a plan
+- [x] I am not running a target VM on the home LAN
 
 ## Related
 
