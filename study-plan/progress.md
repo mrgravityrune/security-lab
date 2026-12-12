@@ -9,11 +9,11 @@ I am not checking off my Security+ SY0-701 practice questions (Oct 29 to Nov 2 2
 - [ ] OSI and TCP/IP
 - [ ] Subnetting (CIDR / VLSM), including 10 drills a day for two weeks
 - [ ] DNS, DHCP, NAT
-- [ ] Switching, routing, VLANs
-- [ ] Firewalls and ports
+- [x] Switching, routing, VLANs
+- [x] Firewalls and ports
 - [ ] Wireshark / tcpdump
 - [ ] Project: map and document my own network
-- [ ] Project: capture DNS to AdGuard (`udp.port == 53 || tcp.port == 853`)
+- [x] Project: capture DNS to AdGuard (`udp.port == 53 || tcp.port == 853`)
 - [ ] Project: inspect a TCP handshake and a TLS session
 
 ## Phase 2
